@@ -1,0 +1,15 @@
+# Local personal signing overrides (do not commit)
+LocalSigning.xcconfig
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# macOS & build artifacts
+.DS_Store
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+.swiftpm/

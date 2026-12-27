@@ -1,0 +1,7 @@
+// Default signing settings for public clones.
+// For local device sideloading, copy LocalSigning.xcconfig.example to
+// LocalSigning.xcconfig (gitignored) and set your Apple Team ID and Bundle ID.
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.ImmichPhotoVerifier
+
+#include? "LocalSigning.xcconfig"

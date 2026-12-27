@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Immich 백업 여부 검증 및 확인된 중복본 정리를 위해 사진 보관함 접근 권한이 필요합니다.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>로컬 네트워크/Tailscale의 Immich 서버에 연결해 백업 여부를 검증합니다.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+</dict>
+</plist>
